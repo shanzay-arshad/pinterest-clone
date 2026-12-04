@@ -3,11 +3,8 @@
 // 1. BACKEND API URL
 // ==========================================
 
-const API_URL =
-    window.location.hostname === "localhost" ||
-    window.location.hostname === "127.0.0.1"
-        ? "http://localhost:8000"
-        : "https://pinterest-backend-orpin.vercel.app";
+
+const API_URL = "https://k9gnzebvs7.execute-api.ap-southeast-2.amazonaws.com";
 
 
 // ==========================================
